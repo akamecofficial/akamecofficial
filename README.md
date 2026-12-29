@@ -1,7 +1,7 @@
 <div align="center">
   <h1><b>akameC</b></h1>
   <p><code>┌──(akamec㉿dev)-[~]</code><br><code>└─$ ./whoami</code></p>
-  <p><em>AI / Deep Learning Engineer & Game Developer</em></p>
+  <p><em>AI / AI & Software Engineering Student | Game Developer</em></p>
 </div>
 
 ---
