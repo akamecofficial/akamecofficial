@@ -1,7 +1,7 @@
 <div align="center">
   <h1><b>akameC</b></h1>
   <p><code>┌──(akamec㉿dev)-[~]</code><br><code>└─$ ./whoami</code></p>
-  <p><em>AI / AI & Software Engineering Student | Game Developer</em></p>
+  <p><em> AI & Software Engineering Student | Game Developer</em></p>
 </div>
 
 ---
@@ -9,7 +9,7 @@
 ### About Me
 * 🎓 Final-year Software Engineering student at Ostim Technical University.
 * 🎮 Founder of **akameC** studio. Currently crafting *[The Pale Sorcerer](https://store.steampowered.com/app/5322470/The_Pale_Sorcerer/)*, a 3D top-down action roguelike with procedural generation and low-poly aesthetics.
-* 🧠 Developing clinical-grade Computer Vision pipelines, Mechanistic Interpretability engines for LLMs, and real-time deep learning systems.
+* 🧠 Developing Computer Vision pipelines, Mechanistic Interpretability tools for LLMs, and real-time deep learning systems.
 * 📱 Crafting scalable cross-platform mobile ecosystems powered by Flutter and Firebase.
 * 🎸 Passionate about electric guitar tone engineering and real-time audio DSP/amp simulation.
 
