@@ -46,7 +46,7 @@
 ### Projects
 
 #### 🔬 Medical AI & Computer Vision
-* 👁️ **[Glaucoma-Segmentation-MiTB3](https://github.com/akamecofficial/Glaucoma-Segmentation-MiTB3):** Clinical deep learning pipeline utilizing YOLOv8 localization, MiT-B3 (Mix Vision Transformer) U-Net segmentation, and Monte Carlo (MC) Dropout uncertainty analysis for retinal fundus imaging.
+* 👁️ **[Glaucoma-Segmentation-MiTB3](https://github.com/akamecofficial/Glaucoma-Segmentation-MiTB3):** Deep learning pipeline utilizing YOLOv8 localization, MiT-B3 (Mix Vision Transformer) U-Net segmentation, and Monte Carlo (MC) Dropout uncertainty analysis for retinal fundus imaging.
 * 🩺 **DermaLens:** Interactive skin cancer classification system leveraging an EfficientNet backbone to classify dermoscopic lesions into 7 diagnostic categories with real-time probability audits.
 * 👤 **VidGen (DeepFace Video Analyzer):** Video face analysis and deepfake detection tool featuring sequential frame processing and RAM optimization to prevent OOM errors during inference.
 
